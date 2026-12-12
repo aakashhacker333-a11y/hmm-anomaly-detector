@@ -63,7 +63,7 @@ hmm-anomaly-detector/
 ### 1. Run the Full Pipeline & Generate Reports
 
 ```powershell
-cd C:\Users\khadk\.gemini\antigravity\scratch\hmm-anomaly-detector
+cd hmm-anomaly-detector
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m hmm_detector.run_pipeline
 ```
