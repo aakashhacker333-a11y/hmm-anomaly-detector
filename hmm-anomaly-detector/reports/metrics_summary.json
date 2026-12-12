@@ -1,0 +1,169 @@
+{
+  "selected_n_states": 3,
+  "covariance_type": "full",
+  "model_selection": [
+    {
+      "n_states": 2,
+      "n_params": 21,
+      "train_log_likelihood": 310.98,
+      "train_ll_per_step": 0.08638,
+      "val_log_likelihood": 119.2,
+      "val_ll_per_step": 0.09933,
+      "aic": -579.96,
+      "bic": -450.0,
+      "converged": true
+    },
+    {
+      "n_states": 3,
+      "n_params": 35,
+      "train_log_likelihood": 3781.58,
+      "train_ll_per_step": 1.05044,
+      "val_log_likelihood": 1264.57,
+      "val_ll_per_step": 1.05381,
+      "aic": -7493.16,
+      "bic": -7276.56,
+      "converged": true
+    },
+    {
+      "n_states": 4,
+      "n_params": 51,
+      "train_log_likelihood": 3797.05,
+      "train_ll_per_step": 1.05474,
+      "val_log_likelihood": 1259.82,
+      "val_ll_per_step": 1.04985,
+      "aic": -7492.11,
+      "bic": -7176.48,
+      "converged": true
+    },
+    {
+      "n_states": 5,
+      "n_params": 69,
+      "train_log_likelihood": 3804.64,
+      "train_ll_per_step": 1.05685,
+      "val_log_likelihood": 1260.57,
+      "val_ll_per_step": 1.05047,
+      "aic": -7471.29,
+      "bic": -7044.27,
+      "converged": true
+    },
+    {
+      "n_states": 6,
+      "n_params": 89,
+      "train_log_likelihood": 3823.03,
+      "train_ll_per_step": 1.06195,
+      "val_log_likelihood": 1246.62,
+      "val_ll_per_step": 1.03885,
+      "aic": -7468.06,
+      "bic": -6917.27,
+      "converged": true
+    }
+  ],
+  "threshold_stats": {
+    "method": "percentile",
+    "percentile": 1.0,
+    "z_sigma": 3.0,
+    "n_train_windows": 2880,
+    "train_ll_mean": 1.00721,
+    "train_ll_std": 0.29706,
+    "train_ll_min": 0.05808,
+    "train_ll_p1": 0.35189,
+    "train_ll_p5": 0.55783,
+    "train_ll_zscore": 0.11605,
+    "selected_threshold": 0.35189
+  },
+  "test_sequence_metrics": {
+    "n_sequences": 35,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "accuracy": 1.0,
+    "tn": 20,
+    "fp": 0,
+    "fn": 0,
+    "tp": 15
+  },
+  "test_stream_metrics": {
+    "total_timesteps": 1200,
+    "evaluated_timesteps": 1176,
+    "window_size": 25,
+    "threshold": 0.35189,
+    "roc_auc": 0.9713,
+    "pr_auc": 0.8672,
+    "precision": 0.7453,
+    "recall": 1.0,
+    "f1_score": 0.8541,
+    "false_positive_rate": 0.0876,
+    "tn": 854,
+    "fp": 82,
+    "fn": 0,
+    "tp": 240,
+    "detected_regions": [
+      [
+        240,
+        333
+      ],
+      [
+        346,
+        346
+      ],
+      [
+        540,
+        542
+      ],
+      [
+        580,
+        693
+      ],
+      [
+        752,
+        757
+      ],
+      [
+        920,
+        1023
+      ]
+    ],
+    "true_regions": [
+      [
+        240,
+        309
+      ],
+      [
+        580,
+        669
+      ],
+      [
+        920,
+        999
+      ]
+    ],
+    "episodes": [
+      {
+        "anomaly_type": "bearing_spike",
+        "true_start": 240,
+        "true_end": 309,
+        "detected": true,
+        "detection_latency_steps": 0,
+        "coverage_rate": 1.0
+      },
+      {
+        "anomaly_type": "thermal_drift",
+        "true_start": 580,
+        "true_end": 669,
+        "detected": true,
+        "detection_latency_steps": 0,
+        "coverage_rate": 1.0
+      },
+      {
+        "anomaly_type": "erratic_oscillation",
+        "true_start": 920,
+        "true_end": 999,
+        "detected": true,
+        "detection_latency_steps": 0,
+        "coverage_rate": 1.0
+      }
+    ]
+  }
+}
